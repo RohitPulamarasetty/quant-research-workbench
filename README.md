@@ -1,6 +1,6 @@
 ![Quant Research Workbench — four synthetic closing prices from the first research exercise](docs/assets/workbench.svg)
 
-[![License: Apache 2.0](https://img.shields.io/badge/license-Apache_2.0-274b53)](LICENSE) [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-275f51)](#quick-start)
+[![Offline research tests](https://github.com/RohitPulamarasetty/quant-research-workbench/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/RohitPulamarasetty/quant-research-workbench/actions/workflows/test.yml) [![License: Apache 2.0](https://img.shields.io/badge/license-Apache_2.0-274b53)](LICENSE) [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-275f51)](#quick-start)
 
 **Quant Research Workbench** pairs a ten-track quantitative finance curriculum with small Python experiments you can audit from source data to result. Start with returns and drawdown, then explore the design of an India-first research terminal.
 
