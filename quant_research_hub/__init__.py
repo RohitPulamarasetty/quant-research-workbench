@@ -1,0 +1,1 @@
+"""Offline quantitative research exercises."""
