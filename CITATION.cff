@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite Quant Research Workbench and the upstream datasets or methods used in your study."
+title: Quant Research Workbench
+authors:
+  - family-names: Pulamarasetty
+    given-names: Rohit Kumar
+license: Apache-2.0
+type: software
